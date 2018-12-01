@@ -1,4 +1,5 @@
 ## `web.env`
+```
 PORT=8080
 BOUNCE_SECRET=test
 POSTGRES_HOST=postgres
@@ -8,9 +9,12 @@ POSTGRES_PASSWORD=bounce
 POSTGRES_DB=bounce
 ALLOWED_ORIGIN=http://localhost:3000
 IMAGE_DIR=/var/bounce/images
+```
 
 ## `postgres.env`
 
+```
 POSTGRES_USER=bounce
 POSTGRES_PASSWORD=bounce
 POSTGRES_DB=bounce
+```
